@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-agartala-resume-template?ref=github)
 
-![NIT Agartala Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a23dcf-03ee-77ec-8132-82024edb6625/1796766276402.webp)
+![NIT Agartala Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a23dcf-03ee-77ec-8132-82024edb6625/1796766276402.webp)
 
 [Download the sample PDF](nit-agartala-resume-template.pdf)
 
