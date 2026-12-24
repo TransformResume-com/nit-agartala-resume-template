@@ -15,6 +15,14 @@ NIT Agartala Resume Template for placement. A one-page A4 resume for NIT Agartal
 
 No LaTeX to compile: edit it online. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of NIT Agartala writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+NIT Agartala resume template, NIT Agartala resume, NIT Agartala CV, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
